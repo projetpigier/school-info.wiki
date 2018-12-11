@@ -6,12 +6,10 @@ Application mobile permettant de diffuser des messages et information à l'endro
 * Les étudiants distants (ou ne pouvant venir a pigier) n’ont pas accès aux informations affichées par l’administration
 * Les étudiants ne reçoivent pas les informations urgentes sur la disponibilité d’un enseignement ou changement de salle à temps
 
-# OBJECTIF GENERAL:
-***
+## OBJECTIF GENERAL:
 Développer par groupe de quatre étudiants une application mobile pour android permettant de diffuser des annonces et informations aux étudiants du groupe PIGIER en 10 séances de 2H
 
-# OBJECTIFS SPECIFIQUES :
-***
+## OBJECTIFS SPECIFIQUES :
 L’application devra etre capable :
 * D’envoyer les notes individuelles de chaque étudiant
 * Envoyer les emplois de temps
@@ -19,8 +17,7 @@ L’application devra etre capable :
 * Alerter sur la disponibilité d’un enseignement
 * Alerter sur les retards/incidents de paiement de scolarité
 
-# LES RESULTATS ATTENDUS:
-***
+## LES RESULTATS ATTENDUS:
 * Une application mobile pour android
 * Un guide utilisateur pour l’application
 
