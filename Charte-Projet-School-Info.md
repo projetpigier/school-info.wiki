@@ -1,10 +1,7 @@
-# LIBELLE DU THEME:
-***
-
+## LIBELLE DU THEME:
 Application mobile permettant de diffuser des messages et information à l'endroit des étudiants d'un établissement
 
-# PROBLEMATIQUE :
-***
+## PROBLEMATIQUE :
 * Les étudiants ne reçoivent pas les annonces d’ordre générales venant de l’administration
 * Les étudiants distants (ou ne pouvant venir a pigier) n’ont pas accès aux informations affichées par l’administration
 * Les étudiants ne reçoivent pas les informations urgentes sur la disponibilité d’un enseignement ou changement de salle à temps
