@@ -1,5 +1,5 @@
 ## LIBELLE DU THEME:
-Application mobile permettant de diffuser des messages et information à l'endroit des étudiants d'un établissement
+Application web permettant de diffuser des messages et information à l'endroit des étudiants d'un établissement
 
 ## PROBLEMATIQUE :
 * Les étudiants ne reçoivent pas les annonces d’ordre générales venant de l’administration
