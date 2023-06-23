@@ -18,6 +18,6 @@ L’application devra etre capable :
 * Alerter sur les retards/incidents de paiement de scolarité
 
 ## LES RESULTATS ATTENDUS:
-* Une application mobile pour android
+* Une application we
 * Un guide utilisateur pour l’application
 
