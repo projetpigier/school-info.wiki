@@ -7,7 +7,7 @@ Application web permettant de diffuser des messages et information à l'endroit 
 * Les étudiants ne reçoivent pas les informations urgentes sur la disponibilité d’un enseignement ou changement de salle à temps
 
 ## OBJECTIF GENERAL:
-Développer par groupe de quatre étudiants une application mobile pour android permettant de diffuser des annonces et informations aux étudiants du groupe PIGIER en 10 séances de 2H
+Développer par groupe de quatre étudiants une application web permettant de diffuser des annonces et informations aux étudiants du groupe PIGIER en 10 séances de 2H
 
 ## OBJECTIFS SPECIFIQUES :
 L’application devra etre capable :
